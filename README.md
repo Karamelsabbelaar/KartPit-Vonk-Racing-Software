@@ -55,7 +55,7 @@ KartPit kan als native Android app gebouwd worden met lokale notificaties en off
 **Windows:** voer `build-apk.cmd` uit  
 **Linux / macOS:** voer `bash build-apk.sh` uit
 
-Het script regelt alles automatisch en kopieert de APK naar je bureaublad.
+Het script regelt alles automatisch.
 
 ### Vereisten
 
